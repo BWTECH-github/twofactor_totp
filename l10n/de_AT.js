@@ -64,6 +64,6 @@ OC.L10N.register(
     "All TOTP setups have been reset." : "Alle TOTP-Einrichtungen wurden zurückgesetzt.",
     "TOTP setups could not be reset." : "Die TOTP-Einrichtungen konnten nicht zurückgesetzt werden.",
     "QR code for TOTP authenticator setup" : "QR-Code zur Einrichtung der TOTP-App",
-    "The code is wrong or has expired. Enter the current code from your app." : "Der Code ist falsch oder abgelaufen. Geben Sie den aktuellen Code aus Ihrer App ein."
+    "The code is wrong or has expired. Enter the current code from your app." : "Der Code ist falsch oder abgelaufen. Gib den aktuellen Code aus deiner App ein."
 },
 "nplurals=2; plural=(n != 1);");
